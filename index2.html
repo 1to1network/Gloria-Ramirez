@@ -5,6 +5,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="Gloria Ramirez" content="width=device-width, initial-scale=1.0">
+    <link href='https://fonts.googleapis.com/css?family=Lato' rel='stylesheet'>
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
 
     <title>Pagina de presentación_Contabilidad en balance </title>
@@ -22,7 +23,12 @@
         }
 
         body {
-            font-family: "Times New Roman", serif;
+            font-family: 'Lato', serif;
+            font-size: 15px;
+            line-height: 25px;
+            font-style: normal;
+            font-weight: 400;
+            color: #818181;
         }
 
         h1 {
@@ -37,33 +43,59 @@
             text-transform: uppercase;
             color: #303030;
             font-weight: 600;
-            margin-bottom: 30px;
+            margin-bottom: 40px;
 
+        }
+
+        .two-column-section {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+            padding-bottom: 80px;
+            padding-top: 80px;
+            padding-left: 30px;
+            padding-right: 30px;
+        }
+
+        .two-column-BigRight {
+            display: grid;
+            grid-template-columns: 25% 75%;
+            gap: 20px;
+            padding-bottom: 40px;
+            padding-top: 40px;
+            padding-left: 30px;
+            padding-right: 30px;
         }
 
         .column {
-            float: left;
-            height: auto;
+            padding: 10px;
         }
 
-        .left {
-            width: 50%;
+        .columnas-grises {
+            padding: 10px;
         }
 
-        .right {
-            width: 50%;
-        }
-
-        .row:after {
-            content: "";
-            display: table;
-            clear: both;
+        .separador {
+            border: none;
+            height: 1px;
+            background-color: rgba(204, 200, 200, 0.256);
+            margin: 20px 0;
         }
 
         .foto1 {
             height: auto;
             width: 100%;
-            padding-top: 100px;
+
+        }
+
+        .foto2 {
+            height: auto;
+            width: 100%;
+
+        }
+
+        .seccion-gris{
+            background-color: #e3e3e3;
         }
     </style>
 </head>
@@ -78,113 +110,137 @@
         <!-- Parecen ser dos columnas lo que utilizan, en la primera va este texto
                 En la segunda columna va la imagen de la señora -->
 
-        <div class="row">
+        <div class="two-column-section">
 
 
-            <div class="column left">
+            <div class="column">
+
                 <h2>BIOGRAFÍA</h2>
-                <p>
-                    <b>Nombre:</b> Gloria Ramírez Arriaga<br>
-                    <b>Nombre de negocio:</b> Contabilidad en Balance<br>
-                    <b>Ubicación:</b> Chabacano 3, Sta Cruz Xochitepec, Xochimilco<br>
-                    <b>Profesión:</b> Contador Público (egresada del Instituto Politécnico Nacional)<br>
-                    <b>Años en este negocio:</b> 31 años<br>
-                    <b>Trabajos anteriores:</b> Despacho "Audimpuestos"<br>
-                </p>
+
+                <p><b>Nombre:</b> Gloria Ramírez Arriaga</p>
+                <p><b>Nombre de negocio:</b> Contabilidad en Balance</p>
+                <p><b>Ubicación:</b> Chabacano 3, Sta Cruz Xochitepec, Xochimilco</p>
+                <p><b>Profesión:</b> Contador Público (egresada del Instituto Politécnico Nacional)</p>
+                <p><b>Años en este negocio:</b> 31 años</p>
+                <p><b>Trabajos anteriores:</b> Despacho "Audimpuestos"</p>
+
+                <hr class="separador">
 
                 <h2>INFORMACIÓN FAMILIAR</h2>
-                <p>
-                    <b>Esposo(a):</b> Juan Sánchez<br>
-                    <b>Hijos:</b> Viridiana y Geovanna<br>
-                    <b>Mascotas:</b> 3 perros, 2 gatos, 1 gallina y 1 paloma<br>
-                    <b>Ciudades donde has residido:</b> Ciudad de México<br>
-                    <b>¿Por cuánto tiempo?:</b> Toda la vida<br>
-                </p>
+
+                <p><b>Esposo(a):</b> Juan Sánchez</p>
+                <p><b>Hijos:</b> Viridiana y Geovanna</p>
+                <p><b>Mascotas:</b> 3 perros, 2 gatos, 1 gallina y 1 paloma</p>
+                <p><b>Ciudades donde has residido:</b> Ciudad de México</p>
+                <p><b>¿Por cuánto tiempo?:</b> Toda la vida</p>
+
+
+                <hr class="separador">
+
                 <p>
                     <b>Pasatiempos:</b> Ir al cine, hacer cosas en la casa, dedicarle tiempo a mi familia y a las
-                    plantas
-                    y animalitos que tenemos en casa. Me gusta ver el beisbol, futbol americano y juegos Olímpicos
-                    normales
-                    y de invierno <br>
-
+                    plantas y animalitos que tenemos en casa. Me gusta ver el beisbol, futbol americano y juegos
+                    Olímpicos
+                    normales y de invierno
+                </p>
+                <p>
                     <b>Una de las experiencias más enriquecedoras en tu vida:</b> Agradecer de las personas que he
-                    tenido a
-                    lo
-                    largo de vida ya que todas han contribuido a mi formación académica, física, mental y
-                    espiritual.<br>
-
-                    <b>Metas:</b> En este 2025 aumentar 5 clientes que sean empresas.<br>
-
+                    tenido a lo largo de vida ya que todas han contribuido a mi formación académica, física, mental y
+                    espiritual.
+                </p>
+                <p>
+                    <b>Metas:</b> En este 2025 aumentar 5 clientes que sean empresas.
+                </p>
+                <p>
                     <b>Algo que nadie de los de aquí sepa sobre ti:</b> Me encanta todo lo que tenga que ver con México,
-                    su música, las costumbres, los bailables, la ropa regional, sus lugares y su gente.<br>
-
+                    su música, las costumbres, los bailables, la ropa regional, sus lugares y su gente.
+                </p>
+                <p>
                     <b>La clave de tu éxito:</b> Constancia, amor a lo que hago y aportar a cada cliente para llevarlo a
                     lograr sus objetivos.
                 </p>
 
             </div>
 
-            <div class="column right">
+            <div class="column">
                 <img src="images/foto 1.jpg" class="foto1">
             </div>
 
         </div>
 
         <!-- Lleva una imagen en el lado izquierdo y el texto va a un costado -->
-        <div>
-            <p>
-                <b>HABILIDADES:</b>
-            <ul>
-                <li>Me gusta mejorar las herramientas de trabajo o formatos para que pueda ser más eficientes y
-                    eficaces.
-                    Así nos ayudarán a ahorrar tiempo, dinero y esfuerzo</li>
-                <li>Cuando hay un problema o conflicto, me gusta saber el origen de este.
-                    Cuando encuentras el origen es más rápido encontrar la solución.</li>
-                <li>La empatía es muy importante para mí. Ya que saber escuchar y entender las necesidades o
-                    problemáticas
-                    de las personas, ayuda a tener un ambiente sano.</li>
-                <li>La sabiduría está en todos lados y con todas las personas, por ello me gusta poner atención para
-                    aprender.</li>
-                <li>Busco el equilibrio, lo justo y tomar una buena decisión.
-                    Ver los pro y contra de las cosas. Para que los resultados sean lo mejor posible para todos.</li>
-            </ul>
+        <div class="seccion-gris">
+            <div class="two-column-BigRight">
+                <div class="columnas-grises">
+                    <img src="images/conta1.jpg" class="foto2">
+                </div>
 
-            <b>OBJETIVOS:</b>
-            <ul>
-                <li>Consolidar mi empresa como una marca que brinda calidad, tranquilidad, eficiencia para sus clientes
-                </li>
-                <li>Tener en este 2025 por lo menos 5 empresas que tengan más de 5 trabajadores.</li>
-                <li>Salir de vacaciones para este año.</li>
-            </ul>
+                <div class="columnas-grises">
+                    <p>
+                        <b>HABILIDADES:</b>
+                    <ul>
+                        <li>Me gusta mejorar las herramientas de trabajo o formatos para que pueda ser más eficientes y
+                            eficaces.
+                            Así nos ayudarán a ahorrar tiempo, dinero y esfuerzo</li>
+                        <li>Cuando hay un problema o conflicto, me gusta saber el origen de este.
+                            Cuando encuentras el origen es más rápido encontrar la solución.</li>
+                        <li>La empatía es muy importante para mí. Ya que saber escuchar y entender las necesidades o
+                            problemáticas
+                            de las personas, ayuda a tener un ambiente sano.</li>
+                        <li>La sabiduría está en todos lados y con todas las personas, por ello me gusta poner atención
+                            para
+                            aprender.</li>
+                        <li>Busco el equilibrio, lo justo y tomar una buena decisión.
+                            Ver los pro y contra de las cosas. Para que los resultados sean lo mejor posible para todos.
+                        </li>
+                    </ul>
 
-            <b>REDES:</b>
-            <ul>
-                <li>CLIENTES: Comercializadoras, Arrendadoras, agencias de viajes, honorarios, agentes de seguros, RIF,
-                    servicios, SAS.</li>
-                <li>AMIGOS: Los que están en mi Facebook,</li>
-                <li>FAMILIARES: Profesores, Tintorería, Papelería, Investigadores, Taxistas, Vendedores de plantas,
-                    Mariachi.</li>
-            </ul>
+                    <b>OBJETIVOS:</b>
+                    <ul>
+                        <li>Consolidar mi empresa como una marca que brinda calidad, tranquilidad, eficiencia para sus
+                            clientes
+                        </li>
+                        <li>Tener en este 2025 por lo menos 5 empresas que tengan más de 5 trabajadores.</li>
+                        <li>Salir de vacaciones para este año.</li>
+                    </ul>
 
-            <b>LOGROS:</b>
-            <ul>
-                <li>Empresas que, por sus problemas en todas sus áreas, tienen sus estados financieros con utilidades no
-                    reales
-                    o muchos gastos no deducibles. Lo que hemos hecho es disminuir estos gastos no deducibles y tener la
-                    información lo más rápido posible.</li>
-                <li>Hemos logrado en las empresas por medio de nuestra orientación han mejorado los procesos
-                    administrativos </li>
-                <li>Se ha disminuido los robos en inventarios</li>
-                <li>Exigimos que todas las operaciones financieras tengas sus comprobantes fiscales y legales (en su
-                    caso)</li>
-                <li>En cuestión laboral hemos exortado en las dos partes, tanto en el patrón como en los empleados,
-                    las buenas prácticas.</li>
-            </ul>
-            <b>INTERESES:</b> Me gusta ir al cine, también me gusta visitar pueblos ya sea de la ciudad o en los
-            estados.
-            Me gusta ver documentales, también me gusta tener mis propios árboles frutales o sembrar un poco en el
-            jardín que tenemos. Me gusta la música y cocinar.
-            </p>
+                    <b>REDES:</b>
+                    <ul>
+                        <li>CLIENTES: Comercializadoras, Arrendadoras, agencias de viajes, honorarios, agentes de
+                            seguros, RIF,
+                            servicios, SAS.</li>
+                        <li>AMIGOS: Los que están en mi Facebook,</li>
+                        <li>FAMILIARES: Profesores, Tintorería, Papelería, Investigadores, Taxistas, Vendedores de
+                            plantas,
+                            Mariachi.</li>
+                    </ul>
+
+                    <b>LOGROS:</b>
+                    <ul>
+                        <li>Empresas que, por sus problemas en todas sus áreas, tienen sus estados financieros con
+                            utilidades no
+                            reales
+                            o muchos gastos no deducibles. Lo que hemos hecho es disminuir estos gastos no deducibles y
+                            tener la
+                            información lo más rápido posible.</li>
+                        <li>Hemos logrado en las empresas por medio de nuestra orientación han mejorado los procesos
+                            administrativos </li>
+                        <li>Se ha disminuido los robos en inventarios</li>
+                        <li>Exigimos que todas las operaciones financieras tengas sus comprobantes fiscales y legales
+                            (en su
+                            caso)</li>
+                        <li>En cuestión laboral hemos exortado en las dos partes, tanto en el patrón como en los
+                            empleados,
+                            las buenas prácticas.</li>
+                    </ul>
+                    <b>INTERESES:</b> Me gusta ir al cine, también me gusta visitar pueblos ya sea de la ciudad o en los
+                    estados.
+                    Me gusta ver documentales, también me gusta tener mis propios árboles frutales o sembrar un poco en
+                    el
+                    jardín que tenemos. Me gusta la música y cocinar.
+                    </p>
+                </div>
+            </div>
         </div>
 
         <div>
